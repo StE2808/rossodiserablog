@@ -163,7 +163,8 @@ figure figcaption{position:static;padding:8px 12px;background:var(--ink);color:v
 .indice a:hover strong,.indice a:focus-visible strong{text-decoration:underline}
 .mov b{color:var(--rosso-chiaro)}
 .mov h2{font-size:26px}
-.faq-item summary{cursor:pointer;min-height:44px}
+.faq-item summary{cursor:pointer;min-height:44px;list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
 .faq-item summary h3{display:inline}
 .faq-item p{margin-top:12px}
 .dato{display:block;padding:48px}
