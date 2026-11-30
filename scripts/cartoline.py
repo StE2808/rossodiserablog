@@ -92,6 +92,7 @@ def scheda(fm):
     return dict(et=e(et), data=e(data), titolo=e(fm['title']), sotto=e(sotto),
                 autore=e(AUTORI.get(fm.get('author', ''), fm.get('author', ''))),
                 img=img.as_uri() if img.is_file() else '',
+                pos=e(str(fm.get('image_posizione', '50% 50%'))),
                 logo=(REPO / 'assets/images/numeri/logo-testata.png').as_uri())
 
 
@@ -99,7 +100,7 @@ def pagina(s, verticale):
     testata = ('<p class="testata"><img alt="" src="%s"><span>Rosso<br>di Sera<b class="blog">blog</b></span></p>'
                % s['logo'])
     riga = '<div class="riga"><b>%s</b><span>%s</span></div>' % (s['et'], s['data'])
-    foto = '<div class="foto">%s</div>' % ('<img alt="" src="%s">' % s['img'] if s['img'] else '')
+    foto = '<div class="foto">%s</div>' % ('<img alt="" src="%s" style="object-position:%s">' % (s['img'], s['pos']) if s['img'] else '')
     lungo = ' lungo' if len(s['titolo']) > 55 else ''
     if verticale:
         corpo = ('<div class="c v' + lungo + '">' + foto + '<div class="sotto">' + riga

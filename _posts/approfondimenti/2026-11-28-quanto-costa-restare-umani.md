@@ -112,7 +112,7 @@ movimenti:
     didascalia: Fatti e cifre del caso, dal 2021 a oggi.
     colonna: Numero
     righe:
-    - cifra: 1,2
+    - cifra: '1,2'
       unita: miliardi di dollari
       testo: Il valore del progetto Nimbus, firmato nel 2021 da Google e Amazon con il governo israeliano.
       fonte: 'Fonte: [openDemocracy](https://www.opendemocracy.net/nice-face-of-the-devil-google-whistleblower-on-ai-gaza-and-breaking-nda/), 6 novembre 2026; [Democracy Now!](https://www.democracynow.org/2026/10/29/sofia_liguori_google_military_tech_ai), 29 ottobre 2026'

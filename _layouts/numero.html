@@ -7,6 +7,7 @@
   le domande, la gerenza.
   - Un blocco con tipo «domanda» diventa una FAQ visibile e finisce nel FAQPage.
   - prova: true  → noindex e una fascia «Versione di prova» in cima.
+  - image_posizione (e posizione nelle frasi): object-position della foto, es. "85% 50%", quando il ritaglio verticale taglia il soggetto.
   - uscita_prevista: true → «Uscita prevista:» davanti alla data.
   - uscita: data mostrata in copertina (se manca, date). Jekyll non pubblica le date future:
     date = giorno in cui si mette online, uscita = la data mostrata in copertina.
@@ -98,7 +99,7 @@
 {% for m in page.movimenti %}<div class="r"><span class="et">{{ m.nome }}</span>{% for s in m.sommario %}<span>{{ s }}</span>{% endfor %}</div>
 {% endfor %}</div>
 </div>
-{% if page.image %}<figure class="foto"><img alt="{{ page.image_alt | escape }}" fetchpriority="high" src="{{ page.image | relative_url }}">
+{% if page.image %}<figure class="foto"><img alt="{{ page.image_alt | escape }}" fetchpriority="high" src="{{ page.image | relative_url }}"{% if page.image_posizione %} style="object-position:{{ page.image_posizione }}"{% endif %}>
 {% if page.image_generata %}<figcaption>Illustrazione generata: la scena non rappresenta un luogo reale.</figcaption>{% elsif page.image_caption %}<figcaption>{{ page.image_caption }}</figcaption>{% endif %}</figure>{% elsif page.prova %}<figure class="foto ph"><b>Immagine di copertina in arrivo</b></figure>{% endif %}
 </section>
 
@@ -143,7 +144,7 @@
 <hr class="filetto">
 {% if d.sotto %}<div class="sotto">{{ d.sotto }}</div>{% endif %}
 </div>
-{% if d.image %}<figure class="foto-f{% if d.adatta %} intera{% endif %}"><img alt="{{ d.image_alt | escape }}" loading="lazy" src="{{ d.image | relative_url }}">{% if d.generata %}<figcaption>Illustrazione generata: la scena non rappresenta un luogo reale.</figcaption>{% elsif d.didascalia %}<figcaption>{{ d.didascalia | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>{% endif %}</figure>{% elsif page.prova %}<figure class="foto-f ph"><b>Immagine in arrivo</b></figure>{% endif %}
+{% if d.image %}<figure class="foto-f{% if d.adatta %} intera{% endif %}"><img alt="{{ d.image_alt | escape }}" loading="lazy" src="{{ d.image | relative_url }}"{% if d.posizione %} style="object-position:{{ d.posizione }}"{% endif %}>{% if d.generata %}<figcaption>Illustrazione generata: la scena non rappresenta un luogo reale.</figcaption>{% elsif d.didascalia %}<figcaption>{{ d.didascalia | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>{% endif %}</figure>{% elsif page.prova %}<figure class="foto-f ph"><b>Immagine in arrivo</b></figure>{% endif %}
 </section>
 {%- elsif d.type == "dati" %}
 {%- assign id_dati = d.titolo | slugify %}
