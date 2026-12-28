@@ -2,7 +2,7 @@
 layout: post
 title: Cuba, la democrazia arriva con gli F-35
 seo_title: 'Attacco Usa a Cuba: Trump, i droni e i file Epstein'
-description: 'Raid con gli F-35 sull’Avana: il diritto internazionale, il Congresso scavalcato e il sospetto di un diversivo dai file Epstein.'
+description: "Raid con gli F-35 sull'Avana: il diritto internazionale, il Congresso scavalcato e il sospetto di un diversivo dai file Epstein."
 date: 2026-12-28 10:44:00 +0100
 author: lino-rialti
 category: politica-estera
@@ -11,16 +11,16 @@ tags:
   - DirittoInternazionale
   - DonaldTrump
   - AttaccoUsaACuba
-  - L’Avana
+  - L'Avana
   - Díaz-Canel
   - FileEpstein
   - InsaiderTrading
   - WarPowerResolution
   - EsportazioneDellaDemocrazia
 image: /assets/images/uploads/IMG_7710.jpeg
-image_caption: L’attacco americano a Cuba in una ricostruzione
-image_alt: L’attacco americano a Cuba in una ricostruzione
-excerpt: Trump colpisce Cuba in nome della sicurezza e della libertà. Ma l’attacco solleva dubbi di legittimità e arriva pochi giorni dopo lo scontro con il Congresso sui file Epstein.
+image_caption: L'attacco americano a Cuba in una ricostruzione
+image_alt: L'attacco americano a Cuba in una ricostruzione
+excerpt: Trump colpisce Cuba in nome della sicurezza e della libertà. Ma l'attacco solleva dubbi di legittimità e arriva pochi giorni dopo lo scontro con il Congresso sui file Epstein.
 focus_keyword: attacco Usa a Cuba
 ---
 
